@@ -1,0 +1,211 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import "tailwind-scrollbar-hide/v4";
+
+@font-face {
+  font-family: "Pelita Grande Std";
+  src: url(..///lib/fonts/Pelita-Std/Pelita-Grande-Std-Regular.otf);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pelita Std";
+  src: url(..///lib/fonts/Pelita-Std/Pelita-Std-Regular.otf);
+  font-display: swap;
+}
+
+* {
+  font-family: "Pelita Grande Std", sans-serif;
+  font-family: "Pelita Std", sans-serif;
+  --swiper-navigation-size: 16px;
+  --swiper-theme-color: #000;
+}
+
+table td,
+table th {
+  @apply border border-[#ffffff4d];
+}
+
+table td a {
+  @apply !text-[#C6C6C6];
+}
+
+.section1 {
+  overflow: hidden;
+}
+
+.rk-table thead {
+  @apply bg-[#F78D1E] font-semibold text-lg whitespace-nowrap;
+
+  td {
+    @apply !text-black;
+  }
+}
+
+.rk-table td {
+  @apply p-4 text-[#A3A3A3];
+}
+
+.borderless-table td {
+  @apply !border-0 !text-white text-base md:text-lg;
+
+  > a {
+    @apply text-right flex items-center gap-1 justify-end !text-[#F78D1E] uppercase;
+
+    span {
+      @apply max-md:hidden;
+    }
+  }
+}
+
+.borderless-table tr {
+  @apply !border-b border-[#5A5A5A];
+}
+
+/* .section1::after {
+    content: "";
+  position: absolute;
+  top: -50%;
+  right: -312px;
+  width: 600;
+  height: 300;
+  transform: rotate(65.731deg);
+  border-radius: 975.959px;
+  opacity: 0.44;
+  background: radial-gradient(50% 50% at 50% 50%, #b2807f 0%, #010101 100%);
+} */
+
+.footer-tabs::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 80%;
+  width: 80%;
+  transform: translate(-50%, -50%);
+  border-radius: 1624px;
+  background: rgba(247, 141, 30, 0.55);
+  filter: blur(379.20001220703125px);
+  z-index: 1;
+}
+
+.why-join-us .item {
+  padding: 30px 20px;
+}
+
+/* For 1 column, no borders are shown */
+@media (max-width: 639px) {
+  /* Tailwind's default mobile breakpoint */
+  .why-join-us .item:not(:last-child) {
+    border-bottom: 1px solid #61584d;
+  }
+}
+
+/* For 2 columns (sm breakpoint) */
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Add vertical line to left column only */
+  .why-join-us .item:nth-child(2n + 1) {
+    border-right: 1px solid #61584d;
+    /* only the left column gets right border */
+  }
+
+  /* Add horizontal lines except last row */
+  .why-join-us .item:nth-child(-n + 2),
+  .why-join-us .item:nth-child(3),
+  .why-join-us .item:nth-child(4) {
+    border-bottom: 1px solid #61584d;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Add vertical line except last column */
+  .why-join-us .item:not(:nth-child(3n)) {
+    border-right: 1px solid #61584d;
+  }
+
+  /* Add bottom border to all except last row */
+  .why-join-us .item {
+    border-bottom: 1px solid #61584d;
+  }
+
+  .why-join-us .item:nth-last-child(-n + 3) {
+    border-bottom: none;
+  }
+}
+
+.custom-popup a {
+  @apply !text-[#939393] !underline;
+}
+
+[x-cloak] {
+  display: none;
+}
+
+.footer-wrapper {
+  z-index: 100;
+}
+
+input {
+  margin-bottom: 0px !important;
+}
+
+.logo-list-section .grid .grid-item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.logo-list-section .grid .grid-item img {
+  max-width: 180px;
+  width: 100%;
+}
+
+.logo-list-section .grid .grid-item:nth-child(n + 1) {
+  @apply border-r border-[#353433];
+}
+
+.logo-list-section .grid .grid-item:nth-child(3) {
+  @apply max-md:border-t border-[#353433];
+}
+
+.logo-list-section .grid .grid-item:nth-child(4) {
+  @apply max-md:!border-t border-[#353433];
+}
+
+.logo-list-section .grid .grid-item:last-child {
+  @apply border-r-0;
+}
+
+.logo-list-section .grid .grid-item:nth-child(2n) {
+  @apply max-md:border-0;
+}
+
+/* .logo-list-section .grid .grid-item:nth-child(2n-1)
+{
+  @apply border-t border-[#61584D];
+} */
+
+.custom-tabs-section__links button {
+  @apply !m-0 lg:!w-full !text-start !px-4 !py-3 !text-base !font-medium max-lg:whitespace-nowrap;
+}
+
+.custom-tabs-section__links button:not(:last-child) {
+  @apply lg:!border-b-[#444];
+}
+
+[x-cloak] {
+  display: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  border: 1px solid;
+  border-radius: 10px;
+  height: 32px !important;
+  width: 32px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "flatsome-child",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "watch": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwind-scrollbar-hide": "^4.0.0",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {
+    "daisyui": "^5.5.14"
+  }
+}
