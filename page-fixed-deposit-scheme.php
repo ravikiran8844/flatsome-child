@@ -36,7 +36,7 @@
             <?php $currentPagePath = get_page_uri(); ?>
 
              <div class="max-md:mt-6 md:mt-8 max-w-fit mx-auto  flex flex-wrap justify-center gap-3 sm:gap-4 max-md:!text-xs md:!text-base md:border border-[#747474] rounded-full sm:p-2">
-            <a href="<?php echo site_url(); ?>/investors/fixed-deposit-scheme" class="px-4 rounded-full py-2 <?php echo ($currentPagePath === 'investors/fixed-deposit-scheme') ? '!bg-[#F78D1E] !text-black !font-semibold' : '!text-white !bg-[#262626]'; ?>">
+                <a href="<?php echo site_url(); ?>/investors/fixed-deposit-scheme" class="px-4 rounded-full py-2 <?php echo ($currentPagePath === 'investors/fixed-deposit-scheme') ? '!bg-[#F78D1E] !text-black !font-semibold' : '!text-white !bg-[#262626]'; ?>">
                     Fixed Deposit Scheme
                 </a>
                 <a href="<?php echo site_url(); ?>/investors/annual-return" class="px-4 rounded-full py-2 <?php echo ($currentPagePath === 'investors/annual-return') ? '!bg-[#F78D1E] !text-black !font-semibold' : '!text-white !bg-[#262626]'; ?>">

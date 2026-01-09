@@ -1,16 +1,18 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: light --default;
+ }
 @import "tailwind-scrollbar-hide/v4";
 
 @font-face {
   font-family: "Pelita Grande Std";
-  src: url(..///lib/fonts/Pelita-Std/Pelita-Grande-Std-Regular.otf);
+  src: url("../lib/fonts/Pelita-Std/Pelita-Grande-Std-Regular.otf");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Pelita Std";
-  src: url(..///lib/fonts/Pelita-Std/Pelita-Std-Regular.otf);
+  src: url("../lib/fonts/Pelita-Std/Pelita-Std-Regular.otf");
   font-display: swap;
 }
 
@@ -208,4 +210,15 @@ input {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.line-under{
+  position: relative;
+}
+.line-under::after {
+  content: "";
+  width: 100%;
+  height: 1px;
+  background-color: red;
+ 
 }
